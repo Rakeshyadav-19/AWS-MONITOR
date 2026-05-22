@@ -1,0 +1,53 @@
+generator client {
+  provider = "prisma-client"
+  output   = "./generated/client"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id            String    @id @default(cuid())
+  name          String?
+  email         String    @unique
+  password      String
+  image         String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  awsSettings   AwsSettings?
+  sessions      Session[]
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  userId    String
+  token     String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model AwsSettings {
+  id                String   @id @default(cuid())
+  userId            String   @unique
+  accessKeyId       String
+  secretAccessKey   String
+  region            String   @default("us-east-1")
+  refreshInterval   Int      @default(60)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model MetricSnapshot {
+  id         String   @id @default(cuid())
+  userId     String
+  service    String
+  metricName String
+  value      Float
+  unit       String?
+  timestamp  DateTime @default(now())
+
+  @@index([userId, service, metricName, timestamp])
+}
