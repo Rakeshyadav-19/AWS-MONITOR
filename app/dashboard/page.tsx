@@ -72,7 +72,7 @@ export default function DashboardPage() {
       </PageHeader>
       {!user?.hasAwsSettings && <NoCredentialsBanner />}
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(185px,1fr))', gap: 14, marginBottom: 28 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(295px,1fr))', gap: 14, marginBottom: 28 }}>
         <StatCard title="EC2 Instances" value={ec2?.summary?.total ?? '—'} subtitle={`${ec2?.summary?.running ?? 0} running`} icon={<Server size={20} />} iconColor="var(--blue)" iconBg="var(--blue-subtle)" loading={loading} />
         <StatCard title="RDS Databases" value={rds?.summary?.total ?? '—'} subtitle={`${rds?.summary?.available ?? 0} available`} icon={<Database size={20} />} iconColor="var(--purple)" iconBg="var(--purple-subtle)" loading={loading} />
         <StatCard title="ECS Services" value={ecs?.summary?.services ?? '—'} subtitle={`${ecs?.summary?.runningTasks ?? 0} tasks`} icon={<Layers size={20} />} iconColor="var(--accent)" iconBg="var(--accent-subtle)" loading={loading} />

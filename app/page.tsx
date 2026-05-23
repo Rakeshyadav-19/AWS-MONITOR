@@ -40,12 +40,19 @@ export default function LandingPage() {
       {/* Navbar */}
       <nav style={{
         position: 'fixed', top: 0, left: 0, right: 0, zIndex: 100,
-        background: scrolled ? 'var(--bg-card)' : 'transparent',
-        borderBottom: scrolled ? '1px solid var(--border)' : '1px solid transparent',
-        backdropFilter: scrolled ? 'blur(12px)' : 'none',
-        transition: 'all 0.25s ease',
+        padding: scrolled ? '10px 20px' : '20px 32px',
+        transition: 'all 0.3s ease'
       }}>
-        <div style={{ maxWidth: 1160, margin: '0 auto', padding: '0 24px', height: 64, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+        <div style={{
+          maxWidth: '1160px', margin: '0 auto',
+          display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+          padding: '8px 16px', borderRadius: '16px',
+          background: scrolled ? 'var(--bg-card)' : 'rgba(255,255,255,0.05)',
+          border: scrolled ? '1px solid var(--border)' : '1px solid transparent',
+          boxShadow: scrolled ? 'var(--shadow-lg)' : 'none',
+          backdropFilter: 'blur(12px)',
+          transition: 'all 0.3s ease'
+        }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
             <div style={{ width: 34, height: 34, borderRadius: 10, background: 'linear-gradient(135deg, var(--accent), #4ade80)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
               <Activity size={17} color="white" />
@@ -190,7 +197,7 @@ export default function LandingPage() {
               { step: 2, title: 'Create a new IAM User', body: 'Click "Users" → "Add users". Set username to "cloud-monitor-monitor". Under Access type select "Programmatic access".' },
               { step: 3, title: 'Attach Read-Only Policies', body: 'Attach: CloudWatchReadOnlyAccess, AmazonEC2ReadOnlyAccess, AmazonS3ReadOnlyAccess, and AWSLambda_ReadOnlyAccess.' },
               { step: 4, title: 'Copy your credentials', body: 'After creation, copy the Access Key ID and Secret Access Key. The secret is shown only once — store it safely.' },
-              { step: 5, title: 'Paste into Cloud Monitor Settings', body: 'Sign in to Cloud Monitor, click Settings in the sidebar, paste your credentials, select your region and save.' },
+              { step: 5, title: 'Paste into Cloud Monitor Settings', body: 'Sign in to Cloud Monitor, click Settings in the navigation bar, paste your credentials, select your region and save.' },
             ].map(item => (
               <div key={item.step} className="card" style={{ padding: '18px 24px', display: 'flex', gap: 16, alignItems: 'flex-start' }}>
                 <div style={{ width: 28, height: 28, borderRadius: '50%', background: 'var(--accent)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 12, fontWeight: 800, flexShrink: 0, marginTop: 1 }}>{item.step}</div>

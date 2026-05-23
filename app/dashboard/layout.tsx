@@ -2,7 +2,7 @@
 import { useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import { useAuth } from '@/components/AuthProvider'
-import Sidebar from '@/components/layout/Sidebar'
+import Navbar from '@/components/layout/Navbar'
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
   const { user, loading } = useAuth()
@@ -26,10 +26,14 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
   if (!user) return null
 
   return (
-    <div>
-      <Sidebar />
+    <div className="min-h-screen bg-background">
+      <Navbar />
       <main className="main-content">
-        <div style={{ padding: '28px 32px' }}>
+        <div style={{ 
+          maxWidth: '1400px', 
+          margin: '0 auto', 
+          padding: '32px' // Navbar height (64px) is handled by globals.css main-content or we will adjust it here
+        }}>
           {children}
         </div>
       </main>
