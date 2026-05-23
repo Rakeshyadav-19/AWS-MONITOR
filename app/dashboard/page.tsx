@@ -8,7 +8,7 @@ import NoCredentialsBanner from '@/components/dashboard/NoCredentialsBanner'
 import { AreaChart, Area, BarChart, Bar, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from 'recharts'
 import { exportToPDF } from '@/lib/export'
 
-const COLORS = ['#ff6b35', '#3b82f6', '#10b981', '#f59e0b', '#8b5cf6', '#ef4444', '#06b6d4', '#84cc16']
+const COLORS = ['#1d883d', '#3b82f6', '#10b981', '#f59e0b', '#8b5cf6', '#ef4444', '#06b6d4', '#84cc16']
 
 export default function DashboardPage() {
   const { user } = useAuth()
@@ -59,7 +59,7 @@ export default function DashboardPage() {
       { heading: 'S3 Buckets', data: s3?.buckets || [], columns: ['name', 'region', 'sizeBytes', 'objectCount'] },
       { heading: 'Lambda Functions', data: lambda?.functions || [], columns: ['functionName', 'runtime', 'memory', 'timeout'] },
       { heading: 'CloudWatch Alarms', data: alarms?.alarms || [], columns: ['alarmName', 'stateValue', 'metricName', 'namespace'] },
-    ], 'cloudpulse-overview')
+    ], 'cloud-monitor-overview')
     setExporting(false)
   }
 

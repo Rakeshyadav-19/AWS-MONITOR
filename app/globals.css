@@ -14,9 +14,9 @@
   --text-primary: #0d1117;
   --text-secondary: #5a6478;
   --text-muted: #8b95a8;
-  --accent: #ff6b35;
-  --accent-hover: #e85d2a;
-  --accent-subtle: #fff3ef;
+  --accent: #1d883d;
+  --accent-hover: #156d30;
+  --accent-subtle: #effaf3;
   --blue: #3b82f6;
   --blue-subtle: #eff6ff;
   --green: #10b981;
@@ -46,9 +46,9 @@
   --text-primary: #f0f2f8;
   --text-secondary: #8892a4;
   --text-muted: #52596a;
-  --accent: #ff6b35;
-  --accent-hover: #ff7d4d;
-  --accent-subtle: #1a1108;
+  --accent: #26a34d;
+  --accent-hover: #2db658;
+  --accent-subtle: #0a180d;
   --blue-subtle: #0a1628;
   --green-subtle: #061812;
   --red-subtle: #180808;
@@ -105,7 +105,7 @@ body {
 .status-dot.pending { background: var(--yellow); }
 
 .gradient-text {
-  background: linear-gradient(135deg, var(--accent) 0%, #ff9a6c 100%);
+  background: linear-gradient(135deg, var(--accent) 0%, #4ade80 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -194,7 +194,7 @@ body {
 }
 .input:focus {
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.12);
+  box-shadow: 0 0 0 3px rgba(29, 136, 61, 0.12);
   background: var(--bg-card);
 }
 .input::placeholder { color: var(--text-muted); }

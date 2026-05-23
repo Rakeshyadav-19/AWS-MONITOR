@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
-import { Cloud, Eye, EyeOff, AlertTriangle, CheckCircle, ArrowRight } from 'lucide-react'
+import { Activity, Eye, EyeOff, AlertTriangle, CheckCircle, ArrowRight } from 'lucide-react'
 
 export default function RegisterPage() {
   const router = useRouter()
@@ -59,7 +59,7 @@ export default function RegisterPage() {
       }} />
       <div style={{
         position: 'absolute', width: 400, height: 400, borderRadius: '50%',
-        background: 'radial-gradient(circle, rgba(255,107,53,0.06) 0%, transparent 70%)',
+        background: 'radial-gradient(circle, rgba(29, 136, 61, 0.06) 0%, transparent 70%)',
         bottom: '-100px', right: '-100px', pointerEvents: 'none',
       }} />
 
@@ -67,11 +67,11 @@ export default function RegisterPage() {
         <div style={{ textAlign: 'center', marginBottom: 32 }}>
           <div style={{
             width: 52, height: 52, borderRadius: 16,
-            background: 'linear-gradient(135deg, var(--accent), #ff9a6c)',
+            background: 'linear-gradient(135deg, var(--accent), #4ade80)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
-            margin: '0 auto 16px', boxShadow: '0 8px 24px rgba(255,107,53,0.3)',
+            margin: '0 auto 16px', boxShadow: '0 8px 24px rgba(29, 136, 61, 0.3)',
           }}>
-            <Cloud size={24} color="white" />
+            <Activity size={24} color="white" />
           </div>
           <h1 style={{ margin: 0, fontSize: 26, fontWeight: 800, letterSpacing: '-0.02em' }}>Create account</h1>
           <p style={{ margin: '8px 0 0', color: 'var(--text-muted)', fontSize: 14 }}>

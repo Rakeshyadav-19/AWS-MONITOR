@@ -4,9 +4,9 @@ import Link from 'next/link'
 import { useState } from 'react'
 import {
   LayoutDashboard, Server, HardDrive, Zap,
-  Bell, Settings, LogOut, Cloud, Sun, Moon,
+  Bell, Settings, LogOut, Activity, Sun, Moon,
   Database, Layers, MessageSquare, Globe, Shield,
-  Users, Route, Scale, Activity,
+  Users, Route, Scale,
   ChevronRight, ChevronDown, Webhook
 } from 'lucide-react'
 import { useAuth } from '@/components/AuthProvider'
@@ -84,11 +84,11 @@ export default function Sidebar() {
       <aside className="sidebar">
         {/* Logo */}
         <div style={{ padding: '16px 14px', borderBottom: '1px solid var(--border)', display: 'flex', alignItems: 'center', gap: 10 }}>
-          <div style={{ width: 34, height: 34, borderRadius: 10, background: 'linear-gradient(135deg, var(--accent), #ff9a6c)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-            <Cloud size={17} color="white" />
+          <div style={{ width: 34, height: 34, borderRadius: 10, background: 'linear-gradient(135deg, var(--accent), #4ade80)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+            <Activity size={17} color="white" />
           </div>
           <div>
-            <div style={{ fontWeight: 800, fontSize: 15, lineHeight: 1.2, letterSpacing: '-0.02em' }}>CloudPulse</div>
+            <div style={{ fontWeight: 800, fontSize: 15, lineHeight: 1.2, letterSpacing: '-0.02em' }}>Cloud Monitor</div>
             <div style={{ fontSize: 10, color: 'var(--text-muted)', fontWeight: 500 }}>AWS Intelligence</div>
           </div>
         </div>
@@ -136,7 +136,7 @@ export default function Sidebar() {
           </button>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '10px 10px', marginTop: 4, borderRadius: 8, background: 'var(--bg-secondary)' }}>
-            <div style={{ width: 30, height: 30, borderRadius: '50%', background: 'linear-gradient(135deg, var(--accent), #ff9a6c)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontSize: 11, fontWeight: 700, flexShrink: 0 }}>{initials}</div>
+            <div style={{ width: 30, height: 30, borderRadius: '50%', background: 'linear-gradient(135deg, var(--accent), #4ade80)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontSize: 11, fontWeight: 700, flexShrink: 0 }}>{initials}</div>
             <div style={{ flex: 1, minWidth: 0 }}>
               <div style={{ fontSize: 12, fontWeight: 600, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{user?.name || 'User'}</div>
               <div style={{ fontSize: 10, color: 'var(--text-muted)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{user?.email}</div>

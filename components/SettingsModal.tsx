@@ -220,7 +220,7 @@ export default function SettingsModal({ onClose }: { onClose: () => void }) {
               {[
                 { step: 1, title: 'Sign in to AWS Console', body: 'Go to console.aws.amazon.com and sign in to your AWS account.' },
                 { step: 2, title: 'Open IAM Service', body: 'Search for "IAM" in the AWS services search bar and open the IAM dashboard.' },
-                { step: 3, title: 'Create a new IAM User', body: 'Click "Users" → "Add users". Enter a username like "cloudpulse-readonly". Select "Access key - Programmatic access".' },
+                { step: 3, title: 'Create a new IAM User', body: 'Click "Users" → "Add users". Enter a username like "cloud-monitor-readonly". Select "Access key - Programmatic access".' },
                 { step: 4, title: 'Attach Permissions', body: 'Attach the following AWS managed policies: ReadOnlyAccess (or custom policy below). This grants read-only access to all services.' },
                 { step: 5, title: 'Get your credentials', body: 'After creating the user, download or copy the Access Key ID and Secret Access Key. You will only see the secret key once!' },
               ].map(item => (

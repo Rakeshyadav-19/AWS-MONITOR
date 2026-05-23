@@ -4,7 +4,7 @@ import { ThemeProvider } from '@/components/ThemeProvider'
 import { AuthProvider } from '@/components/AuthProvider'
 
 export const metadata: Metadata = {
-  title: 'CloudPulse — AWS Intelligence Dashboard',
+  title: 'Cloud Monitor — AWS Intelligence Dashboard',
   description: 'Unified cloud infrastructure monitoring and analytics platform',
 }
 

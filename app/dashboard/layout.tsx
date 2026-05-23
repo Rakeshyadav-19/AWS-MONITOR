@@ -17,7 +17,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100vh' }}>
         <div style={{ textAlign: 'center' }}>
           <div style={{ width: 40, height: 40, border: '3px solid var(--border)', borderTopColor: 'var(--accent)', borderRadius: '50%', animation: 'spin-slow 0.8s linear infinite', margin: '0 auto 12px' }} />
-          <div style={{ color: 'var(--text-muted)', fontSize: 14 }}>Loading CloudPulse...</div>
+          <div style={{ color: 'var(--text-muted)', fontSize: 14 }}>Loading Cloud Monitor...</div>
         </div>
       </div>
     )

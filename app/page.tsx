@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import {
-  Cloud, Activity, Server, HardDrive, Zap, Bell,
+  Activity, Server, HardDrive, Zap, Bell,
   Shield, BarChart2, RefreshCw, ArrowRight, Check,
   Sun, Moon, ExternalLink
 } from 'lucide-react'
@@ -47,10 +47,10 @@ export default function LandingPage() {
       }}>
         <div style={{ maxWidth: 1160, margin: '0 auto', padding: '0 24px', height: 64, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <div style={{ width: 34, height: 34, borderRadius: 10, background: 'linear-gradient(135deg, var(--accent), #ff9a6c)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-              <Cloud size={17} color="white" />
+            <div style={{ width: 34, height: 34, borderRadius: 10, background: 'linear-gradient(135deg, var(--accent), #4ade80)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <Activity size={17} color="white" />
             </div>
-            <span style={{ fontWeight: 800, fontSize: 17, letterSpacing: '-0.02em' }}>CloudPulse</span>
+            <span style={{ fontWeight: 800, fontSize: 17, letterSpacing: '-0.02em' }}>Cloud Monitor</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
             {['Features', 'Services', 'How it Works'].map(item => (
@@ -72,9 +72,9 @@ export default function LandingPage() {
       {/* Hero */}
       <section style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '120px 24px 80px', textAlign: 'center', position: 'relative', overflow: 'hidden' }}>
         <div style={{ position: 'absolute', inset: 0, backgroundImage: 'radial-gradient(circle, var(--border) 1px, transparent 1px)', backgroundSize: '40px 40px', opacity: 0.5, pointerEvents: 'none' }} />
-        <div style={{ position: 'absolute', width: 800, height: 800, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,107,53,0.12) 0%, transparent 65%)', top: '50%', left: '50%', transform: 'translate(-50%, -60%)', pointerEvents: 'none' }} />
+        <div style={{ position: 'absolute', width: 800, height: 800, borderRadius: '50%', background: 'radial-gradient(circle, rgba(29, 136, 61,0.12) 0%, transparent 65%)', top: '50%', left: '50%', transform: 'translate(-50%, -60%)', pointerEvents: 'none' }} />
         <div style={{ maxWidth: 780, position: 'relative' }}>
-          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: 'var(--accent-subtle)', border: '1px solid rgba(255,107,53,0.3)', borderRadius: 20, padding: '5px 14px', marginBottom: 28 }}>
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: 'var(--accent-subtle)', border: '1px solid rgba(29, 136, 61,0.3)', borderRadius: 20, padding: '5px 14px', marginBottom: 28 }}>
             <div style={{ width: 6, height: 6, borderRadius: '50%', background: 'var(--accent)', animation: 'pulse-dot 2s infinite' }} />
             <span style={{ fontSize: 13, fontWeight: 600, color: 'var(--accent)' }}>Live AWS Monitoring · No agents required</span>
           </div>
@@ -82,10 +82,10 @@ export default function LandingPage() {
             Your AWS infrastructure,<br /><span className="gradient-text">finally unified.</span>
           </h1>
           <p style={{ fontSize: 'clamp(16px, 2vw, 19px)', color: 'var(--text-secondary)', lineHeight: 1.7, maxWidth: 580, margin: '0 auto 40px' }}>
-            CloudPulse aggregates EC2, S3, Lambda, and alarms into a single intelligent dashboard. Real-time metrics, trend analysis, and anomaly detection.
+            Cloud Monitor aggregates EC2, S3, Lambda, and alarms into a single intelligent dashboard. Real-time metrics, trend analysis, and anomaly detection.
           </p>
           <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link href="/register" className="btn-primary" style={{ padding: '14px 28px', fontSize: 16, textDecoration: 'none', borderRadius: 12, boxShadow: '0 8px 24px rgba(255,107,53,0.35)' }}>
+            <Link href="/register" className="btn-primary" style={{ padding: '14px 28px', fontSize: 16, textDecoration: 'none', borderRadius: 12, boxShadow: '0 8px 24px rgba(29, 136, 61,0.35)' }}>
               Start for free <ArrowRight size={18} />
             </Link>
             <Link href="/login" className="btn-secondary" style={{ padding: '14px 28px', fontSize: 16, textDecoration: 'none', borderRadius: 12 }}>
@@ -119,7 +119,7 @@ export default function LandingPage() {
         <div style={{ textAlign: 'center', marginBottom: 56 }}>
           <div style={{ fontSize: 12, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--accent)', marginBottom: 12 }}>FEATURES</div>
           <h2 style={{ fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 800, letterSpacing: '-0.02em', margin: '0 0 16px' }}>Everything you need to monitor AWS</h2>
-          <p style={{ fontSize: 16, color: 'var(--text-secondary)', maxWidth: 480, margin: '0 auto' }}>From raw metrics to intelligent insights — CloudPulse gives your team full visibility.</p>
+          <p style={{ fontSize: 16, color: 'var(--text-secondary)', maxWidth: 480, margin: '0 auto' }}>From raw metrics to intelligent insights — Cloud Monitor gives your team full visibility.</p>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: 20 }}>
           {features.map((f, i) => (
@@ -182,15 +182,15 @@ export default function LandingPage() {
           <div style={{ textAlign: 'center', marginBottom: 40 }}>
             <div style={{ fontSize: 12, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--accent)', marginBottom: 12 }}>SECURITY</div>
             <h2 style={{ fontSize: 'clamp(24px, 3.5vw, 38px)', fontWeight: 800, letterSpacing: '-0.02em', margin: '0 0 12px' }}>Create your AWS IAM credentials</h2>
-            <p style={{ fontSize: 15, color: 'var(--text-secondary)', maxWidth: 480, margin: '0 auto' }}>Follow these steps to create a secure read-only IAM user for CloudPulse.</p>
+            <p style={{ fontSize: 15, color: 'var(--text-secondary)', maxWidth: 480, margin: '0 auto' }}>Follow these steps to create a secure read-only IAM user for Cloud Monitor.</p>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
             {[
               { step: 1, title: 'Open AWS IAM Console', body: 'Navigate to console.aws.amazon.com, search for "IAM" and open the Identity and Access Management dashboard.' },
-              { step: 2, title: 'Create a new IAM User', body: 'Click "Users" → "Add users". Set username to "cloudpulse-monitor". Under Access type select "Programmatic access".' },
+              { step: 2, title: 'Create a new IAM User', body: 'Click "Users" → "Add users". Set username to "cloud-monitor-monitor". Under Access type select "Programmatic access".' },
               { step: 3, title: 'Attach Read-Only Policies', body: 'Attach: CloudWatchReadOnlyAccess, AmazonEC2ReadOnlyAccess, AmazonS3ReadOnlyAccess, and AWSLambda_ReadOnlyAccess.' },
               { step: 4, title: 'Copy your credentials', body: 'After creation, copy the Access Key ID and Secret Access Key. The secret is shown only once — store it safely.' },
-              { step: 5, title: 'Paste into CloudPulse Settings', body: 'Sign in to CloudPulse, click Settings in the sidebar, paste your credentials, select your region and save.' },
+              { step: 5, title: 'Paste into Cloud Monitor Settings', body: 'Sign in to Cloud Monitor, click Settings in the sidebar, paste your credentials, select your region and save.' },
             ].map(item => (
               <div key={item.step} className="card" style={{ padding: '18px 24px', display: 'flex', gap: 16, alignItems: 'flex-start' }}>
                 <div style={{ width: 28, height: 28, borderRadius: '50%', background: 'var(--accent)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 12, fontWeight: 800, flexShrink: 0, marginTop: 1 }}>{item.step}</div>
@@ -211,7 +211,7 @@ export default function LandingPage() {
 
       {/* CTA */}
       <section style={{ padding: '96px 24px', textAlign: 'center', maxWidth: 680, margin: '0 auto' }}>
-        <div style={{ background: 'linear-gradient(135deg, var(--accent) 0%, #ff9a6c 100%)', borderRadius: 24, padding: '64px 40px', boxShadow: '0 24px 64px rgba(255,107,53,0.3)' }}>
+        <div style={{ background: 'linear-gradient(135deg, var(--accent) 0%, #4ade80 100%)', borderRadius: 24, padding: '64px 40px', boxShadow: '0 24px 64px rgba(29, 136, 61,0.3)' }}>
           <h2 style={{ margin: '0 0 16px', fontSize: 'clamp(28px, 4vw, 40px)', fontWeight: 800, color: 'white', letterSpacing: '-0.02em' }}>Ready to get full visibility?</h2>
           <p style={{ margin: '0 0 32px', fontSize: 16, color: 'rgba(255,255,255,0.85)', lineHeight: 1.6 }}>Sign up in seconds. Connect your AWS account and see all your infrastructure in real time.</p>
           <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -229,10 +229,10 @@ export default function LandingPage() {
       <footer style={{ borderTop: '1px solid var(--border)', padding: '32px 24px' }}>
         <div style={{ maxWidth: 1160, margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 16 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <div style={{ width: 30, height: 30, borderRadius: 8, background: 'linear-gradient(135deg, var(--accent), #ff9a6c)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-              <Cloud size={15} color="white" />
+            <div style={{ width: 30, height: 30, borderRadius: 8, background: 'linear-gradient(135deg, var(--accent), #4ade80)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <Activity size={15} color="white" />
             </div>
-            <span style={{ fontWeight: 700, fontSize: 15 }}>CloudPulse</span>
+            <span style={{ fontWeight: 700, fontSize: 15 }}>Cloud Monitor</span>
           </div>
           <div style={{ fontSize: 13, color: 'var(--text-muted)' }}>Honours Project in Cloud Computing</div>
           <div style={{ display: 'flex', gap: 20 }}>

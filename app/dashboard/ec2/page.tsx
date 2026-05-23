@@ -136,7 +136,7 @@ export default function EC2Page() {
                 <ReferenceLine key={i} x={new Date(a.timestamp).toLocaleTimeString('en', { hour: '2-digit', minute: '2-digit' })} stroke="var(--red)" strokeDasharray="3 3" label={{ value: '⚠', position: 'top', fontSize: 10 }} />
               ))}
               <Area type="monotone" dataKey="average" name="Average CPU" stroke="#3b82f6" strokeWidth={2} fill="url(#cpuGrad)" />
-              <Area type="monotone" dataKey="maximum" name="Max CPU" stroke="#ff6b35" strokeWidth={1.5} fill="none" strokeDasharray="4 2" />
+              <Area type="monotone" dataKey="maximum" name="Max CPU" stroke="#56a932" strokeWidth={1.5} fill="none" strokeDasharray="4 2" />
             </AreaChart>
           </ResponsiveContainer>
         ) : (

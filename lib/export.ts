@@ -40,7 +40,7 @@ export async function exportToPDF(
   // Header
   doc.setFontSize(20)
   doc.setTextColor(255, 107, 53)
-  doc.text('CloudPulse', 15, 18)
+  doc.text('Cloud Monitor', 15, 18)
   doc.setFontSize(13)
   doc.setTextColor(60, 60, 60)
   doc.text(title, 15, 26)
